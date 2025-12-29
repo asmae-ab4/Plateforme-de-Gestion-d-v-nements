@@ -1,0 +1,24 @@
+server:
+  port: 8085
+
+spring:
+  application:
+    name: notification-service
+  mail:
+    # Configuration SMTP pour l'envoi d'emails via Gmail
+    host: smtp.gmail.com
+    port: 587
+    username: zakariaessebaa@gmail.com  # Remplacez par votre adresse Gmail complète
+    password: sgwr vnkx xzah zgdf    # Mot de passe d'application Gmail
+    properties:
+      mail:
+        smtp:
+          auth: true
+          starttls:
+            enable: true
+            required: true
+
+eureka:
+  client:
+    service-url:
+      defaultZone: http://localhost:8761/eureka/
